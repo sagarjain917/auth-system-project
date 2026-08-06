@@ -17,6 +17,7 @@ public class EmailServices {
   public void sendOtpOnEmail(String email, String otp){
     SimpleMailMessage message = new SimpleMailMessage();
 
+      message.setFrom("jain.sagar.tech@gmail.com");
       message.setTo(email);
       message.setSubject("otp verification");
       message.setText("your otp is " + otp);

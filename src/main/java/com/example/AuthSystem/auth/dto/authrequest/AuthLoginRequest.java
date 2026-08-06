@@ -1,5 +1,7 @@
 package com.example.AuthSystem.auth.dto.authrequest;
 
+import com.example.AuthSystem.auth.authservices.LoginType;
+
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
@@ -7,7 +9,7 @@ import jakarta.validation.constraints.Size;
 public record AuthLoginRequest(
   
 
-  String loginType,
+  LoginType loginType,
   
   @Email
   @NotBlank

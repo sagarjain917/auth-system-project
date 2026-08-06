@@ -21,7 +21,7 @@ public class AuthLoginFactory {
 
       case LoginType.MANUAL -> manualAuthStrategy;
       default -> throw new IllegalArgumentException("invalid type");
-      
+         
     };
   }
 }

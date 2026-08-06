@@ -22,7 +22,7 @@ public class OtpServices{
   
 
   public String saveOtp(String email){
-    otpRepository.deleteByUserEmail(email);
+    otpRepository.deleteByEmail(email);
  
     int otpProcess = SECURE_RANDOM.nextInt(900000) + 100000;
     String otp = String.valueOf(otpProcess);
