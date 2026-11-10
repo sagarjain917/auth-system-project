@@ -46,6 +46,6 @@ public class Token {
   @PrePersist
   public void prePersist(){
     this.createdAt = LocalDateTime.now();
-    this.expiredAt = LocalDateTime.now().plusDays(7);
+    this.expiredAt = LocalDateTime.now().plusDays(1);
   }
 }

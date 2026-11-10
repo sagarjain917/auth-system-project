@@ -50,7 +50,7 @@ public class AuthService {
   private static final Logger log =
     LoggerFactory.getLogger(AuthService.class);
 
-  @Transactional
+    
   public AuthResponse login(AuthLoginRequest request) {
     
     User userEntity = userRepository.findByEmail(request.email()).
