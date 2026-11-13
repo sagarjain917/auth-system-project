@@ -104,7 +104,6 @@ public class AuthService {
     );
   }
   
-  @Transactional
   public void register(AuthRegisterRequest request) {
 
     String email = request.getEmail().toLowerCase().trim();

@@ -3,6 +3,7 @@ package com.example.AuthSystem.auth.authcontroller;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -33,6 +34,10 @@ public class AuthController {
   private static final Logger log =
     LoggerFactory.getLogger(AuthController.class);
 
+  @GetMapping("/check")
+  public String chech(){
+    return "System is running";
+  }
 
   @PostMapping("/login")
   public ResponseEntity<?> userLogin(@Valid @RequestBody AuthLoginRequest request){
